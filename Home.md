@@ -1,4 +1,4 @@
-
+### Section 1
  1)	(For readers who know CSS) Create a new user, then use your browser’s HTML inspector to determine the CSS id for the text “User was successfully created.” What happens when you refresh your browser?         
 
                 A:The id is the same number of position user include, so in my case
@@ -13,17 +13,26 @@
 ***
 3)	What happens if you try create a user with an invalid email address, like “@example.com”?  
  
-                       A:The system alow too.
+                A:The system alow too.
 
 ***
-4)	Destroy each of the users created in the previous exercises. Does Rails display a message by default when a user is destroyed? 
+4)	Destroy each of the users created in the previous exercises. Does Rails display a message by default when a user is destroyed?  
+ 
                 A:Yes and before this a  dialog asking if the user have certain to 
                 destroy. The message display after destroy is ”user was 
                 successfully destroyed”.
 
+***  
+
+### Section 2
+1)	By referring to Figure 2.11, write out the analogous steps for visiting the URL /users/1/edit.  
+
+		A:The user visit the page then the router see where are the right 
+                rout to give acces then the controller call the model to give the 
+                informations about user, then the controller give the response to 
+                the page to user see.  
+
 ***
-	1)	By referring to Figure 2.11, write out the analogous steps for visiting the URL /users/1/edit. 
-		The user visit the page then the router see where are the right rout to give acces then the controller call the model to give the informations about user, then the controller give the response to the page to user see.
 2)	Find the line in the scaffolding code that retrieves the user from the database in the previous exercise. 
 		@users = User.all
 3)	What is the name of the view file for the user edit page? 
