@@ -8,16 +8,19 @@
 ***
 2)	What happens if you try to create a user with a name but no email address? 
 
-             A:The system allow to create the user, don’t have a validation.
+                A:The system allow to create the user, don’t have a validation.
 
 ***
 3)	What happens if you try create a user with an invalid email address, like “@example.com”? 
-The system alow too.
+                The system alow too.
 
 ***
 4	Destroy each of the users created in the previous exercises. Does Rails display a message by default when a user is destroyed? 
-Yes and before this a  dialog asking if the user have certain to destroy. The message display after destroy is ”user was successfully destroyed”.
-	
+                Yes and before this a  dialog asking if the user have certain to 
+                destroy. The message display after destroy is ”user was 
+                successfully destroyed”.
+
+***
 	1)	By referring to Figure 2.11, write out the analogous steps for visiting the URL /users/1/edit. 
 		The user visit the page then the router see where are the right rout to give acces then the controller call the model to give the informations about user, then the controller give the response to the page to user see.
 2)	Find the line in the scaffolding code that retrieves the user from the database in the previous exercise. 
