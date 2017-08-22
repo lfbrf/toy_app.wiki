@@ -11,7 +11,8 @@
                 A:The system allow to create the user, don’t have a validation.
 
 ***
-3)	What happens if you try create a user with an invalid email address, like “@example.com”? 
+3)	What happens if you try create a user with an invalid email address, like “@example.com”?  
+ 
                        A:The system alow too.
 
 ***
