@@ -1,6 +1,6 @@
 
 1)	(For readers who know CSS) Create a new user, then use your browser’s HTML inspector to determine the CSS id for the text “User was successfully created.” What happens when you refresh your browser? 
-              The id is the same number of position user include, so in my case is the second user the id was two. When i refresh the page the id is the same (don’t build a new user) and the message close.
+              +The id is the same number of position user include, so in my case is the second user the id was two. When i refresh the page the id is the same (don’t build a new user) and the message close.
 2)	What happens if you try to create a user with a name but no email address? 
 The system allow to create the user, don’t have a validation.
 3)	What happens if you try create a user with an invalid email address, like “@example.com”? 
