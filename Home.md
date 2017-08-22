@@ -12,7 +12,7 @@
 
 ***
 3)	What happens if you try create a user with an invalid email address, like “@example.com”? 
-                A:The system alow too.
+                       A:The system alow too.
 
 ***
 4)	Destroy each of the users created in the previous exercises. Does Rails display a message by default when a user is destroyed? 
