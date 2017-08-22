@@ -1,0 +1,48 @@
+
+1)	(For readers who know CSS) Create a new user, then use your browser’s HTML inspector to determine the CSS id for the text “User was successfully created.” What happens when you refresh your browser? 
+The id is the same number of position user include, so in my case is the second user the id was two. When i refresh the page the id is the same (don’t build a new user) and the message close.
+2)	What happens if you try to create a user with a name but no email address? 
+The system allow to create the user, don’t have a validation.
+3)	What happens if you try create a user with an invalid email address, like “@example.com”? 
+The system alow too.
+4	Destroy each of the users created in the previous exercises. Does Rails display a message by default when a user is destroyed? 
+Yes and before this a  dialog asking if the user have certain to destroy. The message display after destroy is ”user was successfully destroyed”.
+	
+	1)	By referring to Figure 2.11, write out the analogous steps for visiting the URL /users/1/edit. 
+		The user visit the page then the router see where are the right rout to give acces then the controller call the model to give the informations about user, then the controller give the response to the page to user see.
+2)	Find the line in the scaffolding code that retrieves the user from the database in the previous exercise. 
+		@users = User.all
+3)	What is the name of the view file for the user edit page? 
+		edit.html.erb
+1)	(For readers who know CSS) Create a new micropost, then use your browser’s HTML inspector to determine the CSS id for the text “Micropost was successfully created.” What happens when you refresh your browser?
+		The id is incremental, for this two user the first is 1 and the second 2. When refresh the browser the mensage desapear.
+2)	Try to create a micropost with empty content and no user id.
+		The system allow to create.
+3)	Try to create a micropost with over 140 characters of content (say, the first paragraph from the Wikipedia article on Ruby).
+		The system allow to create this micropost.
+4)	Destroy the microposts from the previous exercises.
+		I’ve destroyed all the content
+
+1)	Try to create a micropost with the same long content used in a previous exercise (Section 2.3.1.1). How has the behavior changed?
+	A message error occurred: Content is too long (maximum is 140 characters)
+2))	(For readers who know CSS) Use your browser’s HTML inspector to determine the CSS id of the error message produced by the previous exercise.
+	The id is : error_explanation
+
+1)	Edit the user show page to display the content of the user’s first micropost. (Use your technical sophistication (Box 1.1) to guess the syntax based on the other content in the file.) Confirm by visiting /users/1 that it worked.
+	Worked fine, 
+<p>
+  <strong>Micropost:</strong>
+  <%= @user.microposts.first.content %>
+</p>
+2)	The code in Listing 2.16 shows how to add a validation for the presence of micropost content in order to ensure that microposts can’t be blank. Verify that you get the behavior shown in Figure 2.16.
+	Yes i get the same message.
+3)	Update Listing 2.17 by replacing FILL_IN with the appropriate code to validate the presence of name and email attributes in the User model (Figure 2.17).
+	The codes of FIL_IN is validates :name and validates :email
+1)	By examining the contents of the Application controller file, find the line that causes ApplicationController to inherit from ActionController::Base.
+	line one : class ApplicationController < ActionController::Base
+2)	Is there an analogous file containing a line where ApplicationRecord inherits from ActiveRecord::Base? Hint: It would probably be a file called something like application_record.rb in the app/models directory.
+	I find it:
+class ApplicationRecord < ActiveRecord::Base
+  self.abstract_class = true
+end
+
