@@ -26,15 +26,18 @@
 
 ### Section 2
 1)	By referring to Figure 2.11, write out the analogous steps for visiting the URL /users/1/edit.  
-
+ 
 		A:The user visit the page then the router see where are the right 
                 rout to give acces then the controller call the model to give the 
                 informations about user, then the controller give the response to 
                 the page to user see.  
 
 ***
-2)	Find the line in the scaffolding code that retrieves the user from the database in the previous exercise. 
-		@users = User.all
+2)	Find the line in the scaffolding code that retrieves the user from the database in the previous exercise.  
+   
+		A:@users = User.all
+
+***
 3)	What is the name of the view file for the user edit page? 
 		edit.html.erb
 1)	(For readers who know CSS) Create a new micropost, then use your browser’s HTML inspector to determine the CSS id for the text “Micropost was successfully created.” What happens when you refresh your browser?
