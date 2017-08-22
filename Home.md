@@ -4,7 +4,8 @@
 
 ***
 2)	What happens if you try to create a user with a name but no email address? 
-A:The system allow to create the user, don’t have a validation.
+
+             A:The system allow to create the user, don’t have a validation.
 
 ***
 3)	What happens if you try create a user with an invalid email address, like “@example.com”? 
