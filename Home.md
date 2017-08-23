@@ -78,23 +78,32 @@
 1)	Edit the user show page to display the content of the user’s first micropost. (Use your technical sophistication (Box 1.1) to guess the syntax based on the other content in the file.) Confirm by visiting /users/1 that it worked.  
 
 	A:Worked fine: 
-                        ` <p>`
-                            `<strong>Micropost:</strong>`
-                            `<%= @user.microposts.first.content %>`
+                        ` <p>`  
+                            `<strong>Micropost:</strong>`  
+                            `<%= @user.microposts.first.content %>`  
                          `</p>`  
 
 ***
-2)	The code in Listing 2.16 shows how to add a validation for the presence of micropost content in order to ensure that microposts can’t be blank. Verify that you get the behavior shown in Figure 2.16.  
+2)	The code in Listing 2.16 shows how to add a validation for the presence of micropost content in order to ensure that microposts can’t be blank. Verify that you get the behavior shown in Figure 2.16.    
   
 	A:Yes i get the same message.  
   
 ***
-3)	Update Listing 2.17 by replacing FILL_IN with the appropriate code to validate the presence of name and email attributes in the User model (Figure 2.17).
-	The codes of FIL_IN is validates :name and validates :email
-1)	By examining the contents of the Application controller file, find the line that causes ApplicationController to inherit from ActionController::Base.
-	line one : class ApplicationController < ActionController::Base
-2)	Is there an analogous file containing a line where ApplicationRecord inherits from ActiveRecord::Base? Hint: It would probably be a file called something like application_record.rb in the app/models directory.
-	I find it:
+3)	Update Listing 2.17 by replacing FILL_IN with the appropriate code to validate the presence of name and email attributes in the User model (Figure 2.17).  
+  
+	A:The codes of FIL_IN is validates :name and validates :email  
+  
+***
+1)	By examining the contents of the Application controller file, find the line that causes ApplicationController to inherit from ActionController::Base.  
+  
+	A:line one : class ApplicationController < ActionController::Base  
+
+***
+2)	Is there an analogous file containing a line where ApplicationRecord inherits from ActiveRecord::Base? Hint: It would probably be a file called something like application_record.rb in the app/models directory.  
+  
+	A:I find it:  
+
+***
 class ApplicationRecord < ActiveRecord::Base
   self.abstract_class = true
 end
