@@ -43,6 +43,8 @@
 		A:edit.html.erb
 
 ***
+
+### Section 3
 1)	(For readers who know CSS) Create a new micropost, then use your browser’s HTML inspector to determine the CSS id for the text “Micropost was successfully created.” What happens when you refresh your browser?  
 
 		A:The id is incremental, for this two user the first is 1 and the 
@@ -65,6 +67,7 @@
 
 ***
 
+### Section 4
 1)	Try to create a micropost with the same long content used in a previous exercise (Section 2.3.1.1). How has the behavior changed?  
 
 	        A:A message error occurred: Content is too long (maximum is 140 characters)  
