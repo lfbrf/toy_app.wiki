@@ -56,12 +56,12 @@
 ***
 3)	Try to create a micropost with over 140 characters of content (say, the first paragraph from the Wikipedia article on Ruby).  
 
-		A:The system allow to create this micropost.  
+         A:The system allow to create this micropost.  
   
 ***
 4)	Destroy the microposts from the previous exercises.  
   
-		A:I’ve destroyed all the content  
+	  A:I’ve destroyed all the content  
 
 ***
 
