@@ -40,38 +40,55 @@
 ***
 3)	What is the name of the view file for the user edit page?  
 
-		edit.html.erb
+		A:edit.html.erb
 
 ***
 1)	(For readers who know CSS) Create a new micropost, then use your browser’s HTML inspector to determine the CSS id for the text “Micropost was successfully created.” What happens when you refresh your browser?  
 
-		The id is incremental, for this two user the first is 1 and the 
+		A:The id is incremental, for this two user the first is 1 and the 
                 second 2. When refresh the browser the mensage desapear.  
 
 ***
 2)	Try to create a micropost with empty content and no user id.  
   
-		The system allow to create.
+		A:The system allow to create.
 
 ***
-3)	Try to create a micropost with over 140 characters of content (say, the first paragraph from the Wikipedia article on Ruby).
-		The system allow to create this micropost.
-4)	Destroy the microposts from the previous exercises.
-		I’ve destroyed all the content
+3)	Try to create a micropost with over 140 characters of content (say, the first paragraph from the Wikipedia article on Ruby).  
 
-1)	Try to create a micropost with the same long content used in a previous exercise (Section 2.3.1.1). How has the behavior changed?
-	A message error occurred: Content is too long (maximum is 140 characters)
-2))	(For readers who know CSS) Use your browser’s HTML inspector to determine the CSS id of the error message produced by the previous exercise.
-	The id is : error_explanation
+		A:The system allow to create this micropost.  
+  
+***
+4)	Destroy the microposts from the previous exercises.  
+  
+		A:I’ve destroyed all the content  
 
-1)	Edit the user show page to display the content of the user’s first micropost. (Use your technical sophistication (Box 1.1) to guess the syntax based on the other content in the file.) Confirm by visiting /users/1 that it worked.
-	Worked fine, 
-<p>
-  <strong>Micropost:</strong>
-  <%= @user.microposts.first.content %>
-</p>
-2)	The code in Listing 2.16 shows how to add a validation for the presence of micropost content in order to ensure that microposts can’t be blank. Verify that you get the behavior shown in Figure 2.16.
-	Yes i get the same message.
+***
+
+1)	Try to create a micropost with the same long content used in a previous exercise (Section 2.3.1.1). How has the behavior changed?  
+
+	A:A message error occurred: Content is too long (maximum is 140 characters)  
+  
+***
+2)	(For readers who know CSS) Use your browser’s HTML inspector to determine the CSS id of the error message produced by the previous exercise.  
+
+	A:The id is : error_explanation  
+  
+***
+1)	Edit the user show page to display the content of the user’s first micropost. (Use your technical sophistication (Box 1.1) to guess the syntax based on the other content in the file.) Confirm by visiting /users/1 that it worked.  
+
+	A:Worked fine: 
+                        ` <p>`
+                            `<strong>Micropost:</strong>`
+                            `<%= @user.microposts.first.content %>`
+                         `</p>`  
+
+***
+2)	The code in Listing 2.16 shows how to add a validation for the presence of micropost content in order to ensure that microposts can’t be blank. Verify that you get the behavior shown in Figure 2.16.  
+  
+	A:Yes i get the same message.  
+  
+***
 3)	Update Listing 2.17 by replacing FILL_IN with the appropriate code to validate the presence of name and email attributes in the User model (Figure 2.17).
 	The codes of FIL_IN is validates :name and validates :email
 1)	By examining the contents of the Application controller file, find the line that causes ApplicationController to inherit from ActionController::Base.
