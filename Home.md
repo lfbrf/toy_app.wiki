@@ -49,9 +49,9 @@
                 second 2. When refresh the browser the mensage desapear.  
 
 ***
-2)	Try to create a micropost with empty content and no user id.  
-  
-		A:The system allow to create.
+2)	Try to create a micropost with empty content and no user id.   
+   
+		A:The system allow to create.  
 
 ***
 3)	Try to create a micropost with over 140 characters of content (say, the first paragraph from the Wikipedia article on Ruby).  
