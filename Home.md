@@ -67,7 +67,7 @@
 
 1)	Try to create a micropost with the same long content used in a previous exercise (Section 2.3.1.1). How has the behavior changed?  
 
-	A:A message error occurred: Content is too long (maximum is 140 characters)  
+	        A:A message error occurred: Content is too long (maximum is 140 characters)  
   
 ***
 2)	(For readers who know CSS) Use your browser’s HTML inspector to determine the CSS id of the error message produced by the previous exercise.  
