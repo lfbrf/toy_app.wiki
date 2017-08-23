@@ -38,12 +38,22 @@
 		A:@users = User.all
 
 ***
-3)	What is the name of the view file for the user edit page? 
+3)	What is the name of the view file for the user edit page?  
+
 		edit.html.erb
-1)	(For readers who know CSS) Create a new micropost, then use your browser’s HTML inspector to determine the CSS id for the text “Micropost was successfully created.” What happens when you refresh your browser?
-		The id is incremental, for this two user the first is 1 and the second 2. When refresh the browser the mensage desapear.
-2)	Try to create a micropost with empty content and no user id.
+
+***
+1)	(For readers who know CSS) Create a new micropost, then use your browser’s HTML inspector to determine the CSS id for the text “Micropost was successfully created.” What happens when you refresh your browser?  
+
+		The id is incremental, for this two user the first is 1 and the 
+                second 2. When refresh the browser the mensage desapear.  
+
+***
+2)	Try to create a micropost with empty content and no user id.  
+  
 		The system allow to create.
+
+***
 3)	Try to create a micropost with over 140 characters of content (say, the first paragraph from the Wikipedia article on Ruby).
 		The system allow to create this micropost.
 4)	Destroy the microposts from the previous exercises.
