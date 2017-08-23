@@ -102,9 +102,24 @@
 2)	Is there an analogous file containing a line where ApplicationRecord inherits from ActiveRecord::Base? Hint: It would probably be a file called something like application_record.rb in the app/models directory.  
   
 	A:I find it:  
+        class ApplicationRecord < ActiveRecord::Base  
+          self.abstract_class = true  
+        end  
+***
+
+1)      Create a few users on the production app.   
+
+        A:Users created  
 
 ***
-class ApplicationRecord < ActiveRecord::Base
-  self.abstract_class = true
-end
+2)      Create a few production microposts for the first user.  
+  
+        A:Microposts created  
+
+***
+3)      By trying to create a micropost with content over 140 characters, confirm that the validation from Listing 2.13 works on the production app.   
+ 
+        A:The micropost was posted in the system.
+
+
 
