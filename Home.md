@@ -78,6 +78,8 @@
 	A:The id is : error_explanation  
   
 ***
+
+### Section 5
 1)	Edit the user show page to display the content of the user’s first micropost. (Use your technical sophistication (Box 1.1) to guess the syntax based on the other content in the file.) Confirm by visiting /users/1 that it worked.  
 
 	A:Worked fine: 
@@ -97,6 +99,8 @@
 	A:The codes of FIL_IN is validates :name and validates :email  
   
 ***
+
+### Section 6
 1)	By examining the contents of the Application controller file, find the line that causes ApplicationController to inherit from ActionController::Base.  
   
 	A:line one : class ApplicationController < ActionController::Base  
@@ -110,6 +114,7 @@
         end  
 ***
 
+### Section 7
 1)      Create a few users on the production app.   
 
         A:Users created  
